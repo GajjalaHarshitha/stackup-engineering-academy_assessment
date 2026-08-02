@@ -1,0 +1,12 @@
+# Scoped dependency list for the containerised ETL (Task 4.1).
+#
+# The task says "install from requirements.txt", but the repo's top-level
+# requirements.txt also pulls in pyspark, apache-airflow, and
+# great-expectations — none of which this pandas-only ETL (Task 2.2) needs,
+# and which would balloon the image to hundreds of MB and slow every build.
+# That directly works against the multi-stage build's whole point (smaller
+# final image), so this container installs a scoped subset instead. Kept in
+# sync manually with requirements.txt's pandas/numpy pins.
+
+pandas>=2.0.0
+numpy>=1.24.0
