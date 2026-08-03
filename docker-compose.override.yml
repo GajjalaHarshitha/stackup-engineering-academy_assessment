@@ -1,0 +1,17 @@
+# Bonus (Task 4.1): adds the containerised ETL as a runnable service without
+# touching docker-compose.yml — compose auto-merges *.override.yml files.
+#
+# Usage:
+#   docker compose run --rm etl
+
+services:
+  etl:
+    build:
+      context: .
+      dockerfile: solutions/submissions/harshitha-gajjala/04_infrastructure/Dockerfile
+    container_name: presight-etl
+    volumes:
+      - ./outputs:/app/outputs
+    environment:
+      DATA_DIR: /app/datasets
+      OUTPUT_DIR: /app/outputs

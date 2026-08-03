@@ -22,8 +22,9 @@ env/
 .env.local
 .env.*.local
 
-# Outputs — candidates generate these locally, they should not be committed
-outputs/
+# Outputs — candidates generate these locally, they should not be committed,
+# except the hand-built Power BI dashboard (not regenerable by any script)
+!outputs/*
 !outputs/.gitkeep
 
 # Spark
@@ -53,6 +54,9 @@ Thumbs.db
 # Docker
 *.log
 
-# Solutions (do not commit solutions)
+# Solutions (do not commit reference solutions) — except my own submission
 solutions/*
 !solutions/.gitkeep
+!solutions/submissions/
+solutions/submissions/*
+!solutions/submissions/harshitha-gajjala/
