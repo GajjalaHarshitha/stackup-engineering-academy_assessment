@@ -24,9 +24,8 @@ env/
 
 # Outputs — candidates generate these locally, they should not be committed,
 # except the hand-built Power BI dashboard (not regenerable by any script)
-outputs/*
+!outputs/*
 !outputs/.gitkeep
-!outputs/presight_dashboard.pbix
 
 # Spark
 derby.log

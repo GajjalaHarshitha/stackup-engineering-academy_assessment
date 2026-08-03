@@ -1,0 +1,7 @@
+Pipeline run: 2026-08-03T17:36:57
+Execution time: 1.22 seconds
+
+Row counts (before -> after cleaning):
+  projects:     500 -> 500
+  employees:    1000 -> 1000
+  transactions: 50000 -> 50000
